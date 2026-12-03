@@ -381,8 +381,8 @@
   .garantia-premium{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:34px;background:linear-gradient(135deg,#1f1a16,#141110);border:1px solid rgba(209,171,95,.35);border-radius:22px;padding:34px 38px;position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
   .garantia-premium::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 50%,rgba(209,171,95,.16),transparent 55%);pointer-events:none}
   .selo-g{width:170px;height:170px;flex:0 0 170px;filter:drop-shadow(0 14px 22px rgba(0,0,0,.55));position:relative}
-  .selo-g .giro{transform-origin:110px 110px;animation:gira 24s linear infinite}
-  @keyframes gira{to{transform:rotate(360deg)}}
+  .selo-g .giro{transform-origin:110px 110px;transform-box:view-box;animation:giraSelo 24s linear infinite}
+  @keyframes giraSelo{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
   .garantia-premium .txt{position:relative}
   .garantia-premium .k{font-family:"Special Elite",monospace;font-size:12px;letter-spacing:.18em;color:var(--dourado);text-transform:uppercase}
   .garantia-premium h3{font-size:clamp(28px,4vw,38px);margin:6px 0 8px}
@@ -850,8 +850,9 @@
           <text x="110" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="3" fill="#efe6d2">DIAS</text>
         </svg>
       <div class="txt">
-        <span class="k">Compra segura</span>
-        <h3>Garantia de 7 dias após a compra</h3>
+        <span class="k">🛡️ Compra 100% segura</span>
+        <h3>Garantia Incondicional de 7 dias</h3>
+        <p>Você acessa e testa o material por 7 dias. Se achar que não é pra você, é só pedir o reembolso dentro desse prazo e você recebe seu dinheiro de volta. Sem pergunta, sem risco nenhum.</p>
       </div>
     </div>
   </div>
